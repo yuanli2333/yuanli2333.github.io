@@ -3,7 +3,10 @@
   const $ = s => document.querySelector(s);
   const $$ = s => Array.from(document.querySelectorAll(s));
   const profile = window.PROFILE;
-  const priority = ['long','hme','cot','llava','bind','t2t'];
+  const priority = [
+    'hme','ecd','long','viewcrafter','sotu','eco','magictime','hbi','volo','madav2',
+    'cot','llava','bind','t2t'
+  ];
   const rank = p => priority.includes(p.id)?priority.indexOf(p.id):priority.length;
   const selected = [...window.SELECTED].sort((a,b)=>rank(a)-rank(b));
   const index = [...selected, ...(window.DBLP_PAPERS || [])];
@@ -21,7 +24,7 @@
   const nav = $('#navigation'), menu = $('#menu'), dialog = $('#details');
   let zh = new URLSearchParams(location.search).get('lang')==='zh';
   if (!location.search) try { zh=localStorage.getItem('yuan-language')==='zh'; } catch {}
-  let expanded=false, all=false, visible=6;
+  let expanded=false, all=false, visible=priority.length;
   const t = (en,cn) => zh?cn:en;
   const tr = pair => pair[Number(zh)];
   const show = (el,text) => {el.textContent=text};
@@ -77,7 +80,7 @@
   }
   function refresh(reset=true, keepPosition=false){
     const q=key(query.value), filtering=q || year.value;
-    if(reset) visible=all?10:6;
+    if(reset) visible=all?10:priority.length;
     const filtered=(all?library:selected).filter(p=>(!year.value||p.year===+year.value)&&(!q||key([p.title,p.venue,...p.authors,p.year].join(' ')).includes(q)));
     $('#all').setAttribute('aria-pressed',String(all));
     $('#selected').setAttribute('aria-pressed',String(!all));

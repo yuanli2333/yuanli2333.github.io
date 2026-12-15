@@ -107,6 +107,56 @@ window.SELECTED = [
     "code": "https://github.com/PKU-YuanGroup/OSP-Next"
   },
   {
+    "id": "viewcrafter",
+    "title": "ViewCrafter: Taming Video Diffusion Models for High-Fidelity Novel View Synthesis",
+    "authors": [
+      "Wangbo Yu",
+      "Jinbo Xing",
+      "Li Yuan",
+      "Wenbo Hu",
+      "Xiaoyu Li",
+      "Zhipeng Huang",
+      "Xiangjun Gao",
+      "Tien-Tsin Wong",
+      "Ying Shan",
+      "Yonghong Tian"
+    ],
+    "venue": "IEEE TPAMI",
+    "year": 2026,
+    "url": "https://doi.org/10.1109/TPAMI.2025.3613256",
+    "code": "https://github.com/Drexubery/ViewCrafter"
+  },
+  {
+    "id": "sotu",
+    "title": "Sparse Orthogonal Parameters Tuning for Continual Learning",
+    "authors": [
+      "Kun-Peng Ning",
+      "Hai-Jian Ke",
+      "Yu-Yang Liu",
+      "Jia-Yu Yao",
+      "Yong-Hong Tian",
+      "Li Yuan"
+    ],
+    "venue": "IJCV",
+    "year": 2026,
+    "url": "https://doi.org/10.1007/s11263-026-02902-3"
+  },
+  {
+    "id": "eco",
+    "title": "Evidence Conflict Sampling for Open-set Active Learning",
+    "authors": [
+      "Kun-Peng Ning",
+      "Hai-Jian Ke",
+      "Jia-Yu Yao",
+      "Yu-Yang Liu",
+      "Yong-Hong Tian",
+      "Li Yuan"
+    ],
+    "venue": "IJCV",
+    "year": 2026,
+    "url": "https://doi.org/10.1007/s11263-025-02600-6"
+  },
+  {
     "id": "ecd",
     "title": "Decoupled peak property learning for efficient and interpretable electronic circular dichroism spectrum prediction",
     "authors": [
@@ -139,6 +189,40 @@ window.SELECTED = [
     "year": 2025,
     "url": "https://arxiv.org/abs/2411.10440",
     "code": "https://github.com/PKU-YuanGroup/LLaVA-CoT"
+  },
+  {
+    "id": "magictime",
+    "title": "MagicTime: Time-Lapse Video Generation Models as Metamorphic Simulators",
+    "authors": [
+      "Shenghai Yuan",
+      "Jinfa Huang",
+      "Yujun Shi",
+      "Yongqi Xu",
+      "Ruijie Zhu",
+      "Bin Lin",
+      "Xinhua Cheng",
+      "Li Yuan",
+      "Jiebo Luo"
+    ],
+    "venue": "IEEE TPAMI",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TPAMI.2025.3558507",
+    "code": "https://github.com/PKU-YuanGroup/MagicTime"
+  },
+  {
+    "id": "hbi",
+    "title": "Hierarchical Banzhaf Interaction for General Video-Language Representation Learning",
+    "authors": [
+      "Peng Jin",
+      "Hao Li",
+      "Li Yuan",
+      "Shuicheng Yan",
+      "Jie Chen"
+    ],
+    "venue": "IEEE TPAMI",
+    "year": 2025,
+    "url": "https://doi.org/10.1109/TPAMI.2024.3522124",
+    "code": "https://github.com/jpthu17/HBI"
   },
   {
     "id": "sora",
@@ -229,6 +313,25 @@ window.SELECTED = [
     "year": 2023,
     "url": "https://doi.org/10.1109/tpami.2022.3206108",
     "code": "https://github.com/sail-sg/volo"
+  },
+  {
+    "id": "madav2",
+    "title": "MADAv2: Advanced Multi-Anchor Based Active Domain Adaptation Segmentation",
+    "authors": [
+      "Munan Ning",
+      "Donghuan Lu",
+      "Yujia Xie",
+      "Dongdong Chen",
+      "Dong Wei",
+      "Yefeng Zheng",
+      "Yonghong Tian",
+      "Shuicheng Yan",
+      "Li Yuan"
+    ],
+    "venue": "IEEE TPAMI",
+    "year": 2023,
+    "url": "https://doi.org/10.1109/TPAMI.2023.3293893",
+    "code": "https://github.com/munanning/MADAv2"
   },
   {
     "id": "t2t",
