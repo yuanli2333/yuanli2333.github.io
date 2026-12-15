@@ -1,0 +1,40 @@
+name: Refresh publications
+
+on:
+  schedule:
+    - cron: '23 21 * * 0' # Monday 05:23 in Shenzhen
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: refresh-publications
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read and validate the DBLP author feed
+        run: python3 scripts/sync_dblp.py
+      - name: Save the index if it changed
+        id: save
+        run: |
+          git add -- data/dblp.js
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh Li Yuan publication index' -- data/dblp.js
+          git push
+          echo 'changed=true' >> "$GITHUB_OUTPUT"
+      - name: Request a branch-based Pages rebuild
+        # Commits made by GITHUB_TOKEN do not automatically trigger a Pages build.
+        if: steps.save.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
